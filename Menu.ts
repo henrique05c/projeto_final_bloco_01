@@ -1,4 +1,8 @@
 import readlinesync = require("readline-sync");
+import { Produto } from "./src/model/Produto";
+import { ProdutoVestuario } from "./src/model/ProdutoVestuario";
+import { ProtudoAcessorio } from "./src/model/ProdutoAcessorio";
+import { ProdutoRepository } from "./src/repository/ProdutoRepository";
 
 export function main() {
 
