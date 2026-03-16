@@ -17,16 +17,8 @@ export class ProdutoVestuario extends Produto {
         this._tamanho = value;
     }
 
-    public get cor(): string {
-        return this._cor;
-    }
-    public set cor(cor: string) {
-        this._cor = cor;
-    }
-
     public visualizar(): void {
         super.visualizar();
         console.log("Tamanho: " + this._tamanho);
-        console.log("Cor: " + this._cor);
     }
 }

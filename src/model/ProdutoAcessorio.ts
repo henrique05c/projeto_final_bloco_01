@@ -1,6 +1,6 @@
 import { Produto } from "./Produto";
 
-export class ProtudoAcessorio extends Produto {
+export class ProdutoAcessorio extends Produto {
     private _material: string;
     private _cor: string;
 

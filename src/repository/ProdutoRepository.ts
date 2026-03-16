@@ -2,8 +2,8 @@ import { Produto } from "../model/Produto";
 
 export interface ProdutoRepository {
     cadastrar(produto: Produto): void;
-    listar(): Produto[];
-    buscarPorId(id: number): Produto | null;
+    visualizar(): void;
+    buscarPorNumero(id: number): void;
     atualizar(produto: Produto): void;
-    apagar(id: number): void;
+    remover(id: number): void;
 }

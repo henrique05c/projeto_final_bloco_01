@@ -1,21 +1,21 @@
 export abstract class Produto {
-    private _id: number;
+    private _numero: number;
     private _nome: string;
     private _preco: number;
     private _tipo: string;
 
-    constructor(id: number, nome: string, preco: number) {
-        this._id = id;
+    constructor(numero: number, nome: string, preco: number) {
+        this._numero = numero;
         this._nome = nome;
         this._tipo = nome;
         this._preco = preco;
     }
 
-    public get id(): number {
-        return this._id;
+    public get numero(): number {
+    return this._numero;
     }
-    public set id(id: number) {
-        this._id = id;
+    public set numero(numero: number) {
+        this._numero = numero;
     }
 
     public get nome(): string {
@@ -54,7 +54,7 @@ export abstract class Produto {
     console.log("\n\n******************************************************");
     console.log("Dados do produto");
     console.log("******************************************************");
-    console.log("ID: " + this._id);
+    console.log("Número: " + this._numero);
     console.log("Nome: " + this._nome);
     console.log("Preço: R$ " + this._preco.toFixed(2));
     console.log("Tipo: " + tipo);
